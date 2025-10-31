@@ -1,0 +1,19 @@
+/* Custom styles not handled by Tailwind CSS */
+
+/* Ensure Inter font is used and define smooth scroll behavior */
+body {
+    font-family: 'Inter', sans-serif;
+    /* Enables smooth transition when clicking internal links (like anchors in the navigation bar) */
+    scroll-behavior: smooth;
+    /* Sets the background color for the body, matching the Tailwind color set in index.html */
+    background-color: #f7f9fb;
+}
+
+/* Custom hover effect for navigation links, using a specific Emerald Green color */
+.nav-link:hover {
+    color: #10B981;
+
+ }
+.nav a {
+    font-weight: 500;
+}
